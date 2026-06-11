@@ -1,0 +1,11 @@
+# Ignore video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+
+# Ignore audio files (optional)
+*.mp3
+*.wav
+*.aac
